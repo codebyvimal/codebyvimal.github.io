@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowUpRight, BookOpen, Clock3, Mail, MapPin, Medal, Sparkles, Star } from "lucide-react";
+import { Clock3, Mail, MapPin, Sparkles } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { email, github, projects } from "@/lib/data";
@@ -13,9 +13,9 @@ import ContactMe from "@/components/manixh/ContactMe";
 import Clock from "@/components/manixh/Clock";
 
 const milestones = [
-  { title: "CS50’s Introduction to Programming with Python", issuer: "Harvard University", Icon: BookOpen,
+  { title: "CS50’s Introduction to Programming with Python", topic: "Python",
     url: "https://certificates.cs50.io/ec102ab1-9e14-4fa7-a745-4b0ac7a7785f.pdf?size=letter" },
-  { title: "5-Day AI Agents course", issuer: "Google × Kaggle", Icon: Medal,
+  { title: "5-Day AI Agents course", topic: "AI",
     url: "https://www.kaggle.com/certification/badges/codebyvimal/108" },
 ];
 
@@ -25,7 +25,6 @@ export default function Home() {
     <header className="navbar"><nav className="navbar-inner" aria-label="Main navigation">
       <div className="navbar-links">{[['Home','#top'], ['Projects','#projects'], ['Experience','#experience'], ['Contact','#contact']].map(([name,url]) =>
         <a className="navbar-link" key={name} href={url}>{name}</a>)}</div>
-      <a className="navbar-star" href={github} aria-label="Open-source projects on GitHub"><Star size={13} fill="#f5bc47" /><span>Open-source</span></a>
     </nav></header>
     <main id="main">
       <section className="hero-section">
@@ -65,7 +64,7 @@ export default function Home() {
         {projects.map(p => <ProjectCard key={p.title} banner={p.cover} name={p.title} github={p.url} tech={p.tech} desc={p.summary} />)}
       </section>
       <section className="container milestones"><SectionTitle>Milestones</SectionTitle>
-        {milestones.map(({title, issuer, Icon, url}) => <a className="milestone" key={url} href={url}><Icon size={17} /><span>{title}<small>{issuer}</small></span><ArrowUpRight size={14} /></a>)}
+        {milestones.map(({title, topic, url}) => <a className="milestone" key={url} href={url}><strong>{title}</strong><span>{topic}</span></a>)}
       </section>
       <ContactMe />
     </main>

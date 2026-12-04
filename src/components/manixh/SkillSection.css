@@ -30,14 +30,14 @@
 .marquee {
   display: flex;
   gap: 1.5rem;
-  animation: marquee 60s linear infinite;
+  animation: marquee 36s linear infinite;
   width: max-content;
   transition: animation-play-state 0.3s ease;
   will-change: transform;
 }
 
 .marquee.reverse {
-  animation: marquee-reverse 60s linear infinite;
+  animation: marquee-reverse 36s linear infinite;
 }
 
 /* Pause animation when user is scrolling or hovering */

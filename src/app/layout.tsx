@@ -7,6 +7,7 @@ const description = "Vimal Prasath builds with AI, Linux, and Python. Explore se
 export const metadata: Metadata = {
   metadataBase: new URL("https://codebyvimal.github.io"),
   title, description,
+  alternates: { canonical: "/" },
   icons: { icon: "/logo.jpg", apple: "/logo.jpg" },
   verification: { google: "f84f790a0af46014" },
   openGraph: { title, description, url: "/", type: "website", images: ["/musashi.png"] },

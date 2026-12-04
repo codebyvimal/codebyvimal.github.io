@@ -18,7 +18,7 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible { outline: 2px s
 section { scroll-margin-top: 63px; }
 .skip { position: fixed; left: 1rem; top: -5rem; background: #202323; padding: 8px; z-index: 1100; }
 .skip:focus { top: 4px; }
-.profile-banner { width: min(calc(100% - 36px),664px); margin: 0 auto; height: clamp(85px,15vw,115px); background: #191b1c url('/ridgeline.webp') center 58% / cover; filter: saturate(.38); border: 1px solid #393b3c; border-radius: 5px; }
+.profile-banner { width: min(calc(100% - 36px),664px); margin: 0 auto; height: clamp(85px,15vw,115px); background: #191b1c url('/bamboo-ink.webp') center 30% / cover; border: 1px solid #393b3c; border-radius: 5px; }
 .hero-section .hero-section-profile { min-height: 132px; margin-top: -14px; align-items: flex-start; }
 .hero-section .hero-section-avatar { width: 118px; height: 118px; border-radius: 12px; background: #111; overflow:hidden; }
 .hero-section-avatar img { display: block; }
@@ -38,10 +38,8 @@ section { scroll-margin-top: 63px; }
 .hero-section .about-me .contact-me { margin: 16px 0 10px; gap: 10px; }
 .contact-btn { gap: 6px; }
 .icon-btn { position: relative; min-width: 30px; }
-.icon-btn::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 5px); padding: 3px 7px; color: #171717; background: #eee; border-radius: 3px; font-size: 11px; pointer-events: none; opacity: 0; transition: opacity .15s; }
+.icon-btn::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 5px); padding: 3px 7px; color: #f4f4f4; background: #242627; border: 1px solid #505253; box-shadow: 0 3px 8px #0008; border-radius: 3px; font-size: 11px; pointer-events: none; opacity: 0; transition: opacity .15s; }
 .icon-btn:is(:hover,:focus-visible)::after { opacity: 1; }
-.skill-heading { display: flex; align-items: center; justify-content: space-between; }
-.motion-control { background: transparent; color: #aaa; border: 0; padding: 8px; cursor: pointer; }
 .skill-section .marquee-container { overflow: hidden; }
 .skill-section .marquee { gap: 0; }
 .skill-group { display: flex; align-items: center; justify-content: space-around; min-width: 680px; }
@@ -49,6 +47,7 @@ section { scroll-margin-top: 63px; }
 .experience-section { margin-top: 18px; }
 .exp-header { max-width: calc(100% - 18px); }
 .calendar-scroll { max-width: 100%; overflow-x: auto; }
+.calendar-day-tip { position: fixed; z-index: 1001; pointer-events: none; transform: translate(-50%, calc(-100% - 5px)); padding: 4px 8px; border: 1px solid #505253; border-radius: 4px; background: #242627; color: #f4f4f4; box-shadow: 0 3px 8px #0008; font-size: 12px; white-space: nowrap; }
 .calendar-caption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 13px; margin-top: 7px; }
 .calendar-caption span { display: inline-flex; gap: 4px; align-items: center; }
 .calendar-caption i { width: 11px; height: 11px; border-radius: 2px; }
@@ -58,8 +57,8 @@ section { scroll-margin-top: 63px; }
 .project-section .project-header-row { flex-wrap: wrap; }
 .milestones { margin-bottom: 24px; }
 .milestone { display:flex; align-items: center; gap:12px; padding:12px; border-bottom: 1px dashed #444; font-size:14px; }
-.milestone span { flex:1; }
-.milestone small { display:block; color:#aaa; }
+.milestone strong { flex: 1; }
+.milestone span { color: #aaa; font: 12px ui-monospace, monospace; }
 .milestone:hover { background: #161819; }
 @media (max-width: 520px) {
   .hero-section .hero-section-avatar-wrapper { width: 91px; height: 94px; margin: 0 12px 0 0; }
@@ -75,7 +74,7 @@ section { scroll-margin-top: 63px; }
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
-  .skill-group[aria-hidden=true], .motion-control { display:none; }
+  .skill-group[aria-hidden=true] { display:none; }
   .skill-section .marquee, .skill-group { width: 100%; min-width: 0; flex-wrap: wrap; justify-content: flex-start; gap: 8px; }
 }
 .skill-icon img[src$="/GitHub.png"], .skill-icon img[src$="/Vercel.png"] { filter: brightness(0) invert(.9); }
