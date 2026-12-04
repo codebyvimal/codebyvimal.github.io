@@ -1,16 +1,17 @@
 import Image from "next/image";
-import { ArrowRight, ArrowUp, ArrowUpRight, BookOpen, ChevronDown, Mail, Medal } from "lucide-react";
-import { IconBrandGithub, IconBrandLeetcode, IconBrandLinkedin, IconBrandX } from "@tabler/icons-react";
-import SkillsRibbon from "@/components/skills-ribbon";
+import { ArrowUpRight, BookOpen, Clock3, Mail, MapPin, Medal, Sparkles, Star } from "lucide-react";
+import { FaGithub } from "react-icons/fa";
+import { FaXTwitter } from "react-icons/fa6";
 import { email, github, projects } from "@/lib/data";
+import { socialLinks } from "@/lib/social-links";
+import SectionTitle from "@/components/manixh/SectionTitle";
+import SkillsRibbon from "@/components/skills-ribbon";
+import Experience from "@/components/manixh/Experience";
+import Calendar from "@/components/manixh/Calendar";
+import ProjectCard from "@/components/manixh/ProjectCard";
+import ContactMe from "@/components/manixh/ContactMe";
+import Clock from "@/components/manixh/Clock";
 
-const contacts = [
-  { name: "Email me", href: "mailto:" + email, Icon: Mail },
-  { name: "GitHub", href: github, Icon: IconBrandGithub },
-  { name: "LinkedIn", href: "https://www.linkedin.com/in/codebyvimal", Icon: IconBrandLinkedin },
-  { name: "X", href: "https://x.com/codebyvimal", Icon: IconBrandX },
-  { name: "LeetCode", href: "https://leetcode.com/u/code_by_vimal/", Icon: IconBrandLeetcode },
-];
 const milestones = [
   { title: "CS50’s Introduction to Programming with Python", issuer: "Harvard University", Icon: BookOpen,
     url: "https://certificates.cs50.io/ec102ab1-9e14-4fa7-a745-4b0ac7a7785f.pdf?size=letter" },
@@ -19,62 +20,59 @@ const milestones = [
 ];
 
 export default function Home() {
-  return (
-    <div className="shell" id="top">
-      <a className="skip" href="#main">Skip to content</a>
-      <header>
-        <a className="wordmark" href="#top"><span className="seal" aria-hidden="true">vp</span>codebyvimal</a>
-        <nav aria-label="Main navigation"><a href="#about">About</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
-      </header>
-      <main id="main">
-        <section className="hero" id="about" aria-labelledby="name">
-          <div className="wallpaper" aria-hidden="true" />
-          <div className="hero-copy">
-            <p className="eyebrow">Builder &amp; AI learner</p>
-            <h1 id="name">Vimal<br /><i>Prasath.</i></h1>
-            <p className="signature">@codebyvimal</p>
-          </div>
-        </section>
-        <div className="intro">
-          <h2>A builder first.</h2>
-          <p>Solitude, discipline, and a stubborn need to understand how things work got me here. These days I’m learning AI by building with it. Data structures and algorithms are my side quest.</p>
-          <div className="actions">{contacts.map(({ name, href, Icon }) => (
-            <a className="key" key={name} href={href}><Icon size={15} />{name}</a>
-          ))}</div>
+  return <div id="top">
+    <a className="skip" href="#main">Skip to content</a>
+    <header className="navbar"><nav className="navbar-inner" aria-label="Main navigation">
+      <div className="navbar-links">{[['Home','#top'], ['Projects','#projects'], ['Experience','#experience'], ['Contact','#contact']].map(([name,url]) =>
+        <a className="navbar-link" key={name} href={url}>{name}</a>)}</div>
+      <a className="navbar-star" href={github} aria-label="Open-source projects on GitHub"><Star size={13} fill="#f5bc47" /><span>Open-source</span></a>
+    </nav></header>
+    <main id="main">
+      <section className="hero-section">
+        <div className="profile-banner" aria-hidden="true" />
+        <div className="hero-section-profile">
+          <div className="hero-section-avatar-wrapper"><div className="hero-section-avatar">
+            <Image src="/musashi.png" alt="Vimal’s Musashi profile picture" width={132} height={132} priority />
+          </div></div>
+          <div className="hero-section-profile-info"><div className="hero-section-profile-main">
+            <h1 className="hero-section-profile-name">Vimal Prasath <Sparkles size={17} className="spark" /></h1>
+            <a className="hero-section-profile-username" href={github}>@codebyvimal</a>
+            <strong className="hero-section-profile-status-row">Building with AI.</strong>
+            <div className="hero-section-profile-meta-row"><MapPin size={12} /> India <span className="hero-section-profile-dot">·</span><Clock3 size={12} /><Clock /></div>
+          </div></div>
         </div>
-        <SkillsRibbon />
-        <section id="work">
-          <div className="section-head"><h2>Selected projects</h2><a className="small-link" href={github + '?tab=repositories'}>All repos <ArrowRight size={14} /></a></div>
-          <div className="projects">{projects.map(project => (
-            <a className="project" href={project.url} key={project.title}>
-              <div className="cover"><Image src={project.cover} alt="" width={760} height={420} /></div>
-              <div className="project-body"><span className="medium">{project.medium}</span>
-                <h3>{project.title}</h3><p>{project.summary}</p>
-                <span className="source"><IconBrandGithub size={15} />Source <ArrowUpRight size={14} /></span>
-              </div>
-            </a>
-          ))}</div>
-        </section>
-        <section>
-          <div className="section-head"><h2>Experience</h2></div>
-          <details className="experience" open>
-            <summary><Image src="/logos/TMA.png" alt="" width={48} height={48} />
-              <span><strong>Track My Academy</strong><small>Blog writing intern</small></span>
-              <span className="dates">Jan – Apr 2026</span><ChevronDown size={16} />
-            </summary>
-            <p>Writing for Track My Academy gave me my first look at how a startup works from the inside.</p>
-          </details>
-        </section>
-        <section>
-          <div className="section-head"><h2>Milestones</h2></div>
-          {milestones.map(({ title, issuer, url, Icon }) => (
-            <a className="milestone" href={url} key={title}><Icon size={20} /><span><strong>{title}</strong><small>{issuer}</small></span><ArrowUpRight size={16} /></a>
-          ))}
-        </section>
-        <footer id="contact"><div><h2>Get in touch</h2><a className="email" href={'mailto:' + email}>{email} <ArrowUpRight size={15} /></a></div>
-          <a className="key" href="#top" aria-label="Back to top"><ArrowUp size={16} /></a>
-        </footer>
-      </main>
-    </div>
-  );
+        <div className="container about-me">
+          <ul className="about-bio">
+            <li>I’m a <strong>builder first.</strong> I learn by taking things apart and making my own.</li>
+            <li>Solitude, discipline, and a stubborn need to understand <strong>how things work</strong> got me here.</li>
+            <li>These days I’m <strong>learning AI by building with it.</strong> DSA is my side quest.</li>
+          </ul>
+          <div className="hero-divider" />
+          <div className="community-links">{[
+            { name:'Vimal Prasath', note:'@codebyvimal', action:'Follow', url:'https://x.com/codebyvimal', Icon: FaXTwitter },
+            { name:'GitHub', note:'Projects & source code', action:'Explore', url:github, Icon: FaGithub },
+          ].map(({ name,note,action,url,Icon }) => <a href={url} className="twitter-card" key={url}>
+            <span className="twitter-card-left"><Icon /></span><span className="twitter-card-middle"><strong className="twitter-name">{name}</strong><span className="twitter-handle">{note}</span></span><span className="twitter-follow-btn">{action}</span>
+          </a>)}</div>
+          <div className="contact-me"><a className="contact-btn" href={'mailto:' + email}><Mail size={14} />Email Me</a><span aria-hidden="true">|</span>
+            {socialLinks.filter(link => link.name !== 'Email').map(link => <a className="contact-link-btn icon-btn" href={link.url} key={link.name} aria-label={link.name} data-tip={link.name}>{link.icon}</a>)}
+          </div>
+        </div>
+      </section>
+      <SkillsRibbon />
+      <section className="experience-section" id="experience"><SectionTitle>Work Experience</SectionTitle><Experience /><Calendar /></section>
+      <section className="project-section" id="projects"><SectionTitle>My Projects</SectionTitle>
+        {projects.map(p => <ProjectCard key={p.title} banner={p.cover} name={p.title} github={p.url} tech={p.tech} desc={p.summary} />)}
+      </section>
+      <section className="container milestones"><SectionTitle>Milestones</SectionTitle>
+        {milestones.map(({title, issuer, Icon, url}) => <a className="milestone" key={url} href={url}><Icon size={17} /><span>{title}<small>{issuer}</small></span><ArrowUpRight size={14} /></a>)}
+      </section>
+      <ContactMe />
+    </main>
+    <footer className="footer"><div className="footer-content">
+      <p className="footer-quote">“The journey itself is the true destination.”</p>
+      <p className="footer-made">Built by Vimal Prasath ❤️</p>
+      <div className="footer-bottom"><span className="footer-copyright">© {new Date().getUTCFullYear()} Vimal Prasath</span><span className="footer-visitors"><Clock /></span></div>
+    </div></footer>
+  </div>;
 }
