@@ -59,28 +59,24 @@
 
 @media (max-width: 700px) {
   .calendar-container {
-    padding: 16px 25px;
+    padding: 14px 16px;
+  }
+
+  .calendar-svg {
+    width: 460px;
+    height: auto;
+    display: block;
   }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 420px) {
   .calendar-container {
     margin: 12px auto;
-    padding: 12px 20px;
+    padding: 12px 14px;
   }
-}
 
-@media (max-width: 360px) {
-  .calendar-container {
-    margin: 10px auto;
-    padding: 10px 20px;
-  }
-}
-
-@media (max-width: 354px) {
-  .calendar-container {
-    margin: 8px 0px;
-    padding: 8px 20px;
+  .calendar-svg {
+    width: 430px;
   }
 }
 

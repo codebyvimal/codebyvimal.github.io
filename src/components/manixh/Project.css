@@ -154,6 +154,22 @@
   position: relative;
 }
 
+.project-private-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fbbf24;
+  opacity: 0.9;
+}
+
+.private-badge .sponsor-icon {
+  color: #fbbf24;
+}
+
+.private-badge .sponsor-text {
+  color: rgba(255, 255, 255, 0.85);
+}
+
 .demo-warning-container {
   position: relative;
   display: inline-flex;
@@ -374,8 +390,8 @@
 
 @media (max-width: 700px) {
   .project-section {
-    padding-left: 25px;
-    padding-right: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
   .project-card {
     flex-direction: column;

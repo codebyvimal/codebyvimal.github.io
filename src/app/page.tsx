@@ -61,7 +61,18 @@ export default function Home() {
       <SkillsRibbon />
       <section className="experience-section" id="experience"><SectionTitle>Work Experience</SectionTitle><Experience /><Calendar /></section>
       <section className="project-section" id="projects"><SectionTitle>My Projects</SectionTitle>
-        {projects.map(p => <ProjectCard key={p.title} banner={p.cover} name={p.title} github={p.url} tech={p.tech} desc={p.summary} />)}
+        {projects.map(p => (
+          <ProjectCard
+            key={p.title}
+            banner={p.cover}
+            name={p.title}
+            github={p.url}
+            tech={p.tech}
+            desc={p.summary}
+            isPrivate={p.isPrivate}
+            statusLabel={p.statusLabel}
+          />
+        ))}
       </section>
       <section className="container milestones"><SectionTitle>Milestones</SectionTitle>
         {milestones.map(({title, topic, url}) => <a className="milestone" key={url} href={url}><strong>{title}</strong><span>{topic}</span></a>)}

@@ -12,9 +12,10 @@ const end = dateAt(lastWeek * 7 + snapshot.weeks[lastWeek].length - 1);
 const endLabel = end.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
 export default function Calendar() {
+  const svgWidth = snapshot.weeks.length * 15;
   return <div className="calendar-container">
     <CalendarScroll>
-      <svg width={snapshot.weeks.length * 15} height={120} role="img" aria-label={'GitHub contributions through ' + endLabel}>
+      <svg className="calendar-svg" width={svgWidth} height={120} viewBox={`0 0 ${svgWidth} 120`} role="img" aria-label={'GitHub contributions through ' + endLabel}>
         {snapshot.weeks.map((week, w) => {
           const first = dateAt(w * 7);
           return <g key={w} transform={`translate(${w * 15},0)`}>

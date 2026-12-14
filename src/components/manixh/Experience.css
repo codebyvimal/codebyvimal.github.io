@@ -315,211 +315,100 @@
     padding-right: 20px;
   }
   .exp-timeline-container {
-    padding: 10px 0;
-  }
-  .exp-timeline-line {
-    left: 22px;
-  }
-  .exp-timeline-dot {
-    left: 23px;
-    width: 10px;
-    height: 10px;
-    top: 26px;
-  }
-  .exp-card {
-    margin-left: 28px;
-  }
-  .exp-header {
-    flex-wrap: wrap;
-    gap: 6px;
-    margin: 0 8px;
-    margin-top: 6px;
-  }
-  .exp-header-left {
-    flex-wrap: wrap;
-  }
-  .exp-company-row {
-    min-height: 0;
-    gap: 4px;
-  }
-  .exp-status-badge {
-    display: flex;
-    align-items: center;
-  }
-  .exp-status-dot {
-    line-height: 1;
-    vertical-align: middle;
-  }
-  .exp-logo {
-    width: 34px;
-    height: 34px;
-    border-radius: 6px;
-    margin-bottom: 4px;
-  }
-  .exp-company-name {
-    font-size: 0.82rem;
-  }
-  .exp-role-text {
-    font-size: 0.76rem;
-  }
-  .exp-role {
-    font-size: 0.7rem !important;
-  }
-  .exp-meta {
-    font-size: 0.7rem;
-  }
-}
-
-@media (max-width: 400px) {
-  .experience-section {
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .exp-timeline-container {
-    padding: 8px 0;
+    padding: 14px 6px;
   }
   .exp-timeline-line {
     left: 18px;
   }
   .exp-timeline-dot {
     left: 19px;
-    width: 9px;
-    height: 9px;
-    top: 25px;
+    width: 11px;
+    height: 11px;
+    top: 28px;
   }
   .exp-card {
-    margin-left: 22px;
+    margin-left: 26px;
   }
-  .exp-logo {
-    width: 30px;
-    height: 30px;
+  .exp-header {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 4px 8px 0;
   }
-  .exp-company-name {
-    font-size: 0.78rem;
+  .exp-header-left {
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+  .exp-header-right {
+    width: 100%;
+    justify-content: space-between;
+    padding-right: 0;
+    margin-top: 2px;
+  }
+  .exp-company-row {
+    min-height: 0;
+    gap: 6px;
   }
   .exp-status-badge {
     display: flex;
     align-items: center;
+    font-size: 0.72rem;
+    padding: 2px 7px;
+    height: 20px;
   }
   .exp-status-dot {
     line-height: 1;
     vertical-align: middle;
   }
-  .exp-role {
-    font-size: 0.65rem !important;
+  .exp-logo {
+    width: 40px;
+    height: 40px;
+    border-radius: 7px;
+    margin-bottom: 0;
+  }
+  .exp-company-name {
+    font-size: 0.95rem;
   }
   .exp-role-text {
-    font-size: 0.72rem;
+    font-size: 0.85rem;
+    margin-top: 2px;
+  }
+  .exp-role {
+    font-size: 0.85rem !important;
   }
   .exp-meta {
-    font-size: 0.65rem;
-  }
-  .exp-company-icons span {
-    font-size: 0.6em !important;
+    font-size: 0.78rem;
   }
   .exp-bullets {
-    font-size: 0.72rem;
-    padding-left: 14px;
+    font-size: 0.84rem;
+    line-height: 1.6;
   }
 }
 
 @media (max-width: 360px) {
   .experience-section {
-    padding-left: 14px;
-    padding-right: 14px;
-  }
-  .exp-status-badge {
-    display: flex;
-    align-items: center;
-  }
-  .exp-status-dot {
-    line-height: 1;
-    vertical-align: middle;
-  }
-  .exp-timeline-container {
-    padding: 6px 0;
+    padding-left: 16px;
+    padding-right: 16px;
   }
   .exp-timeline-line {
     left: 16px;
   }
   .exp-timeline-dot {
     left: 17px;
-    width: 8px;
-    height: 8px;
-    top: 22px;
   }
   .exp-card {
-    margin-left: 20px;
+    margin-left: 24px;
   }
   .exp-logo {
-    width: 28px;
-    height: 28px;
+    width: 36px;
+    height: 36px;
   }
   .exp-company-name {
-    font-size: 0.74rem;
-  }
-  .exp-role {
-    font-size: 0.6rem !important;
+    font-size: 0.9rem;
   }
   .exp-role-text {
-    font-size: 0.7rem;
+    font-size: 0.82rem;
   }
   .exp-meta {
-    font-size: 0.6rem;
-  }
-  .exp-company-icons span {
-    font-size: 0.55em !important;
-  }
-}
-
-@media (max-width: 354px) {
-  .experience-section {
-    padding-left: 12px;
-    padding-right: 12px;
-  }
-  .exp-status-badge {
-    display: flex;
-    align-items: center;
-    gap: 1px;
-    padding: 1px 4px 1px 2px;
-  }
-  .exp-status-dot {
-    line-height: 1;
-    vertical-align: middle;
-  }
-  .exp-timeline-container {
-    padding: 4px 0;
-  }
-  .exp-timeline-line {
-    left: 14px;
-  }
-  .exp-timeline-dot {
-    left: 15px;
-    width: 7px;
-    height: 7px;
-    top: 19px;
-  }
-  .exp-card {
-    margin-left: 18px;
-  }
-  .exp-logo {
-    width: 24px;
-    height: 24px;
-  }
-  .exp-company-name {
-    font-size: 0.7rem;
-  }
-  .exp-role {
-    font-size: 0.55rem !important;
-  }
-  .exp-role-text {
-    font-size: 0.66rem;
-  }
-  .exp-meta {
-    font-size: 0.55rem;
-  }
-  .exp-company-icons span {
-    font-size: 0.5em !important;
-    padding: 1px 4px 1px 2px !important;
+    font-size: 0.75rem;
   }
 }
