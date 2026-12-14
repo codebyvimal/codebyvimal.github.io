@@ -1,0 +1,30 @@
+# Vimal Prasath (@codebyvimal)
+
+> Builder first. Learning AI by building with it, based in India.
+
+- Site: https://codebyvimal.github.io/
+- GitHub: https://github.com/codebyvimal
+- X: https://x.com/codebyvimal
+- LinkedIn: https://www.linkedin.com/in/codebyvimal
+- LeetCode: https://leetcode.com/u/code_by_vimal/
+- Email: vimworks.ai@gmail.com
+
+## About
+
+I'm a builder first — I learn by taking things apart and making my own. Currently focused on learning and building with AI, with DSA as a side quest.
+
+## Experience
+
+- **Blog writing intern** at [Track My Academy](https://trackmyacademy.com) (Jan – Apr 2026): First exposure to how a startup works from the inside.
+
+## Selected Projects
+
+- **Omarchy Focus Gate**: A Linux desktop plugin that unlocks gaming after a study session. (`Shell`, `Linux`, `Omarchy`) — https://github.com/codebyvimal/omarchy-focus-gate
+- **Stash App**: A personal productivity and self-gamification app that turns everyday tasks into a rewarding personal economy. (`React`, `TypeScript`, `Tailwind`, `Supabase`) — https://github.com/codebyvimal/stash
+- **Day Journal** *(Private · Under active development)*: An offline Android journal for daily tasks, habits, and time blocks with a long-press radial Compass — built without streaks or guilt. (`Kotlin`, `Jetpack Compose`, `Android`) — https://github.com/codebyvimal/day-journal
+- **Deep Work Tracker**: A command-line journal for focused work sessions; final project for CS50P. (`Python`, `CLI`) — https://github.com/codebyvimal/CS50_Public_Learning/tree/main/Final%20Project
+
+## Milestones
+
+- [CS50’s Introduction to Programming with Python](https://certificates.cs50.io/ec102ab1-9e14-4fa7-a745-4b0ac7a7785f.pdf?size=letter)
+- [5-Day AI Agents course (Kaggle)](https://www.kaggle.com/certification/badges/codebyvimal/108)
