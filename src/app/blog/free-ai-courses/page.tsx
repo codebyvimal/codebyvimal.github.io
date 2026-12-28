@@ -9,7 +9,6 @@ import {
   COURSE_STEPS,
   EXTRA_RESOURCES,
   isValidExternalUrl,
-  OG_IMAGE,
   PAGE_COPY,
   PAGE_SEO,
   PUBLISH_DATE,
@@ -34,27 +33,12 @@ export const metadata: Metadata = {
     locale: "en_IN",
     publishedTime: PUBLISH_DATE,
     authors: ["Vimal Prasath"],
-    images: [
-      {
-        url: OG_IMAGE.url,
-        width: OG_IMAGE.width,
-        height: OG_IMAGE.height,
-        type: OG_IMAGE.type,
-        alt: OG_IMAGE.alt,
-      },
-    ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: PAGE_SEO.title,
     description: PAGE_SEO.description,
     creator: "@codebyvimal",
-    images: [
-      {
-        url: OG_IMAGE.url,
-        alt: OG_IMAGE.alt,
-      },
-    ],
   },
 };
 

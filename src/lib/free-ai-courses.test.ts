@@ -7,7 +7,6 @@ import {
   EXTRA_RESOURCES,
   findUnfilledPlaceholders,
   isValidExternalUrl,
-  OG_IMAGE,
   PAGE_COPY,
   PAGE_SEO,
   PUBLISH_DATE,
@@ -46,16 +45,11 @@ test("all external URLs are valid and no placeholders remain", () => {
   assert.deepEqual(findUnfilledPlaceholders(), []);
 });
 
-test("builds BlogPosting JSON-LD and OG image metadata with required SEO fields", () => {
-  assert.equal(OG_IMAGE.width, 1200);
-  assert.equal(OG_IMAGE.height, 630);
-  assert.equal(isValidExternalUrl(OG_IMAGE.url), true);
-
+test("builds BlogPosting JSON-LD with required SEO fields", () => {
   const ld = buildBlogPostingJsonLd();
   assert.equal(ld["@type"], "BlogPosting");
   assert.equal(ld.headline, PAGE_COPY.title);
   assert.equal(ld.description, PAGE_SEO.description);
-  assert.equal(ld.image, OG_IMAGE.url);
   assert.equal(ld.url, CANONICAL_URL);
   assert.equal(ld.author.name, "Vimal Prasath");
   assert.equal(ld.datePublished, PUBLISH_DATE);
