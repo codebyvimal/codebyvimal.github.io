@@ -49,14 +49,12 @@ export const metadata: Metadata = {
     siteName: "Vimal Prasath Portfolio",
     locale: "en_IN",
     type: "website",
-    images: [{ url: "/musashi.png", alt: "Vimal Prasath portfolio preview" }],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title,
     description,
     creator: "@codebyvimal",
-    images: ["/musashi.png"],
   },
 };
 
