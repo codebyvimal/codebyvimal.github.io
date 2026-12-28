@@ -39,6 +39,15 @@ export const PAGE_SEO = {
     "A simple four-step path of free AI courses for first-year students: understand AI, use it, learn Python and machine learning, then build agents.",
 };
 
+export const OG_IMAGE = {
+  path: "/blog/free-ai-courses-og.png",
+  url: `${SITE_URL}/blog/free-ai-courses-og.png`,
+  width: 1200,
+  height: 630,
+  type: "image/png",
+  alt: "Start Learning AI: A Free Path for First-Years — 1. Understand, 2. Use, 3. Code, 4. Build, by Vimal Prasath.",
+};
+
 export const PAGE_COPY = {
   title: "Start Learning AI: A Free Path for First-Years",
   byline: "By Vimal Prasath · Last checked 28 December 2026",
@@ -227,6 +236,7 @@ export function buildBlogPostingJsonLd() {
     "@type": "BlogPosting",
     headline: PAGE_COPY.title,
     description: PAGE_SEO.description,
+    image: OG_IMAGE.url,
     url: CANONICAL_URL,
     mainEntityOfPage: {
       "@type": "WebPage",
