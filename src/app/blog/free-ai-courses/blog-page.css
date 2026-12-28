@@ -1,0 +1,241 @@
+.blog-article {
+  padding-top: 40px;
+  padding-bottom: 48px;
+}
+
+.blog-header {
+  margin-bottom: 48px;
+  padding-bottom: 28px;
+  border-bottom: 1px dashed #393b3c;
+}
+
+.blog-title {
+  margin: 0 0 14px;
+  font-size: clamp(1.65rem, 4vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: #fff;
+}
+
+.blog-byline {
+  margin: 0 0 22px;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.blog-intro {
+  margin: 0;
+  max-width: 58ch;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #c7c7c7;
+}
+
+.blog-step {
+  margin-top: 48px;
+}
+
+.blog-step-lead {
+  margin: 4px 0 22px;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #a4a4a4;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #101213;
+  border: 1.5px dashed #444;
+  border-radius: 4px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-3px);
+  border-color: #888;
+  background: #161819;
+}
+
+.course-card:focus-visible {
+  outline: 2px solid #c1c9c5;
+  outline-offset: 3px;
+  border-color: #c1c9c5;
+  transform: translateY(-2px);
+}
+
+.course-card-media {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #141617;
+  border-bottom: 1px solid #242627;
+  overflow: hidden;
+}
+
+.course-media-purple {
+  background: #4844a3;
+}
+
+.course-media-white {
+  background: #ffffff;
+}
+
+.course-media-black {
+  background: #0b0b0b;
+}
+
+.course-media-violet {
+  background: #864b8b;
+}
+
+.course-card-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+.course-card-img-cover {
+  height: 100%;
+  object-fit: cover;
+}
+
+.course-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px;
+}
+
+.course-card-title {
+  margin: 0 0 4px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.course-card-provider {
+  margin: 0 0 10px;
+  font-family: ui-monospace, monospace;
+  font-size: 0.76rem;
+  line-height: 1.4;
+  color: #888;
+}
+
+.course-card-desc {
+  margin: 0 0 14px;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: #b3b3b3;
+}
+
+.course-card-note {
+  margin: 0 0 14px;
+  padding-top: 10px;
+  border-top: 1px dashed #393b3c;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: #c7c7c7;
+}
+
+.course-card-tag {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 3px 8px;
+  border: 1px solid #393b3c;
+  border-radius: 3px;
+  background: #1a1b1c;
+  font-family: ui-monospace, monospace;
+  font-size: 0.72rem;
+  line-height: 1.3;
+  color: #d4d8d6;
+}
+
+.blog-more {
+  padding-top: 8px;
+}
+
+.extra-links {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.extra-links li {
+  border-bottom: 1px dashed #393b3c;
+}
+
+.extra-link {
+  display: block;
+  padding: 13px 4px;
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: #d4d8d6;
+  text-decoration: underline;
+  text-decoration-color: #505253;
+  text-underline-offset: 4px;
+  transition:
+    color 0.2s ease,
+    text-decoration-color 0.2s ease;
+}
+
+.extra-link:hover {
+  color: #fff;
+  text-decoration-color: #df796c;
+}
+
+.extra-link:focus-visible {
+  outline: 2px solid #c1c9c5;
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.blog-closing {
+  margin: 48px 0 0;
+  padding: 20px 0 0;
+  border-top: 1px dashed #393b3c;
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.65;
+  color: #eee;
+}
+
+@media (max-width: 600px) {
+  .blog-article {
+    padding-top: 28px;
+    padding-bottom: 32px;
+  }
+
+  .blog-header {
+    margin-bottom: 36px;
+    padding-bottom: 22px;
+  }
+
+  .blog-step {
+    margin-top: 38px;
+  }
+
+  .course-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

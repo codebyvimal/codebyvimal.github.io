@@ -11,6 +11,7 @@ import Calendar from "@/components/manixh/Calendar";
 import ProjectCard from "@/components/manixh/ProjectCard";
 import ContactMe from "@/components/manixh/ContactMe";
 import Clock from "@/components/manixh/Clock";
+import SiteHeader from "@/components/SiteHeader";
 
 const milestones = [
   { title: "CS50’s Introduction to Programming with Python", topic: "Python",
@@ -22,10 +23,7 @@ const milestones = [
 export default function Home() {
   return <div id="top">
     <a className="skip" href="#main">Skip to content</a>
-    <header className="navbar"><nav className="navbar-inner" aria-label="Main navigation">
-      <div className="navbar-links">{[['Home','#top'], ['Projects','#projects'], ['Experience','#experience'], ['Contact','#contact']].map(([name,url]) =>
-        <a className="navbar-link" key={name} href={url}>{name}</a>)}</div>
-    </nav></header>
+    <SiteHeader active="home" />
     <main id="main">
       <section className="hero-section">
         <div className="profile-banner" aria-hidden="true" />
