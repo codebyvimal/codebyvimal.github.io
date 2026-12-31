@@ -10,6 +10,13 @@ import {
   PUBLISH_DATE,
   SITE_URL,
 } from "@/lib/free-ai-courses";
+import {
+  CANONICAL_URL as OBSIDIAN_CANONICAL_URL,
+  PAGE_COPY as OBSIDIAN_PAGE_COPY,
+  PAGE_PATH as OBSIDIAN_PAGE_PATH,
+  PUBLISH_DATE as OBSIDIAN_PUBLISH_DATE,
+  PUBLISH_DATE_DISPLAY as OBSIDIAN_PUBLISH_DATE_DISPLAY,
+} from "@/lib/my-ai-read-old-notes";
 import "./blog-index.css";
 
 const blogIndexUrl = `${SITE_URL}/blog/`;
@@ -43,6 +50,13 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    href: OBSIDIAN_PAGE_PATH,
+    title: OBSIDIAN_PAGE_COPY.title,
+    summary: OBSIDIAN_PAGE_COPY.summary,
+    dateDisplay: OBSIDIAN_PUBLISH_DATE_DISPLAY,
+    dateTime: OBSIDIAN_PUBLISH_DATE,
+  },
+  {
     href: PAGE_PATH,
     title: PAGE_COPY.title,
     summary: PAGE_SEO.description,
@@ -63,6 +77,12 @@ const blogJsonLd = {
     url: `${SITE_URL}/`,
   },
   blogPost: [
+    {
+      "@type": "BlogPosting",
+      headline: OBSIDIAN_PAGE_COPY.title,
+      url: OBSIDIAN_CANONICAL_URL,
+      datePublished: OBSIDIAN_PUBLISH_DATE,
+    },
     {
       "@type": "BlogPosting",
       headline: PAGE_COPY.title,
