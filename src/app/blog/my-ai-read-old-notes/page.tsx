@@ -9,14 +9,18 @@ import {
   buildBlogPostingJsonLd,
   CANONICAL_URL,
   FOLDER_STRUCTURE,
+  GRAPH_IMAGE,
+  GRAPH_IMAGE_ALT,
+  GRAPH_IMAGE_HEIGHT,
+  GRAPH_IMAGE_WIDTH,
   GRAPH_LEGEND,
-  HERO_IMAGE,
-  HERO_IMAGE_ALT,
-  HERO_IMAGE_HEIGHT,
-  HERO_IMAGE_WIDTH,
   PAGE_COPY,
   PAGE_SEO,
   PUBLISH_DATE,
+  SHARE_IMAGE,
+  SHARE_IMAGE_ALT,
+  SHARE_IMAGE_HEIGHT,
+  SHARE_IMAGE_WIDTH,
   SITE_URL,
   SIX_RULES,
   TOKEN_ROWS,
@@ -24,7 +28,7 @@ import {
 import CopyPromptButton from "./CopyPromptButton";
 import "./blog-post.css";
 
-const absoluteHeroImage = `${SITE_URL}${HERO_IMAGE}`;
+const absoluteShareImage = `${SITE_URL}${SHARE_IMAGE}`;
 
 export const metadata: Metadata = {
   title: {
@@ -45,10 +49,10 @@ export const metadata: Metadata = {
     authors: ["Vimal Prasath"],
     images: [
       {
-        url: absoluteHeroImage,
-        width: HERO_IMAGE_WIDTH,
-        height: HERO_IMAGE_HEIGHT,
-        alt: HERO_IMAGE_ALT,
+        url: absoluteShareImage,
+        width: SHARE_IMAGE_WIDTH,
+        height: SHARE_IMAGE_HEIGHT,
+        alt: SHARE_IMAGE_ALT,
       },
     ],
   },
@@ -57,7 +61,7 @@ export const metadata: Metadata = {
     title: PAGE_SEO.title,
     description: PAGE_SEO.description,
     creator: "@codebyvimal",
-    images: [absoluteHeroImage],
+    images: [absoluteShareImage],
   },
 };
 
@@ -117,10 +121,10 @@ export default function MyAiReadOldNotesPage() {
 
             <figure className="blog-figure">
               <Image
-                src={HERO_IMAGE}
-                alt={HERO_IMAGE_ALT}
-                width={HERO_IMAGE_WIDTH}
-                height={HERO_IMAGE_HEIGHT}
+                src={GRAPH_IMAGE}
+                alt={GRAPH_IMAGE_ALT}
+                width={GRAPH_IMAGE_WIDTH}
+                height={GRAPH_IMAGE_HEIGHT}
                 loading="eager"
                 className="blog-figure-img"
               />

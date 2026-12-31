@@ -3,11 +3,17 @@ export const PAGE_PATH = "/blog/my-ai-read-old-notes/";
 export const CANONICAL_URL = `${SITE_URL}${PAGE_PATH}`;
 export const PUBLISH_DATE = "2026-12-31";
 export const PUBLISH_DATE_DISPLAY = "31 December 2026";
-export const HERO_IMAGE = "/assets/blog/my-ai-read-old-notes.png";
-export const HERO_IMAGE_WIDTH = 1200;
-export const HERO_IMAGE_HEIGHT = 627;
-export const HERO_IMAGE_ALT =
+export const SHARE_IMAGE = "/assets/blog/my-ai-read-old-notes.png";
+export const SHARE_IMAGE_WIDTH = 1200;
+export const SHARE_IMAGE_HEIGHT = 627;
+export const SHARE_IMAGE_ALT =
   "Card titled 'My AI read old notes and downgraded my app. How a linked vault fixed it.' next to a color-coded Obsidian graph view of linked project notes.";
+
+export const GRAPH_IMAGE = "/assets/blog/obsidian-vault-graph.png";
+export const GRAPH_IMAGE_WIDTH = 880;
+export const GRAPH_IMAGE_HEIGHT = 665;
+export const GRAPH_IMAGE_ALT =
+  "Obsidian graph view of the My Tomato project vault showing color-coded linked notes centered around 00-HUB.";
 
 export const PAGE_SEO = {
   title: "My AI Read Old Notes and Downgraded My App | Vimal Prasath",
@@ -119,7 +125,7 @@ export function buildBlogPostingJsonLd() {
     "@type": "BlogPosting",
     headline: PAGE_COPY.title,
     description: PAGE_SEO.description,
-    image: `${SITE_URL}${HERO_IMAGE}`,
+    image: `${SITE_URL}${SHARE_IMAGE}`,
     url: CANONICAL_URL,
     mainEntityOfPage: {
       "@type": "WebPage",
