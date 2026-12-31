@@ -71,12 +71,11 @@
 }
 
 .blog-inline-code {
-  padding: 2px 6px;
-  border: 1px solid #303233;
+  padding: 1px 5px;
   border-radius: 3px;
-  background: #141617;
+  background: rgba(255, 255, 255, 0.07);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 0.84em;
+  font-size: 0.85em;
   color: #e6e8e7;
 }
 
@@ -99,11 +98,8 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px 16px;
-  margin: 14px 0 12px;
-  padding: 12px 14px;
-  background: #101213;
-  border: 1px dashed #393b3c;
-  border-radius: 4px;
+  margin: 12px 0 14px;
+  padding: 0;
   list-style: none;
 }
 
@@ -126,8 +122,8 @@
 .blog-rules {
   display: flex;
   flex-direction: column;
-  gap: 14px;
-  margin: 18px 0 20px;
+  gap: 12px;
+  margin: 18px 0 22px;
   padding: 0;
   list-style: none;
   counter-reset: rules;
@@ -135,12 +131,10 @@
 
 .blog-rule {
   position: relative;
-  padding: 14px 16px 14px 44px;
-  background: #101213;
-  border: 1px dashed #393b3c;
-  border-radius: 4px;
-  font-size: 0.94rem;
-  line-height: 1.65;
+  padding-left: 26px;
+  max-width: 65ch;
+  font-size: 0.96rem;
+  line-height: 1.68;
   color: #c2c2c2;
   counter-increment: rules;
 }
@@ -148,11 +142,11 @@
 .blog-rule::before {
   content: counter(rules) ".";
   position: absolute;
-  top: 14px;
-  left: 16px;
+  top: 0;
+  left: 0;
   font-family: ui-monospace, monospace;
-  font-size: 0.85rem;
-  font-weight: 700;
+  font-size: 0.88rem;
+  font-weight: 600;
   color: #df796c;
 }
 
@@ -295,13 +289,8 @@
   }
 
   .blog-rule {
-    padding: 12px 14px 12px 38px;
-    font-size: 0.9rem;
-  }
-
-  .blog-rule::before {
-    top: 12px;
-    left: 14px;
+    padding-left: 24px;
+    font-size: 0.93rem;
   }
 
   .blog-table th,
